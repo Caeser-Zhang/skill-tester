@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nav-bg: #0f0f23;
+  --color-nav-hover: #1a1a3e;
+  --color-nav-active: #2a2a5e;
+  --color-nav-border: #2a2a5e;
+  --color-nav-text: #a0a0c0;
+  --color-nav-text-active: #ffffff;
+  --color-header-bg: #0f0f23;
+  --color-card-bg: #ffffff;
+  --color-card-bg-alt: #f5f3ff;
+  --color-card-border: #e5e7eb;
+  --color-card-shadow: rgba(0, 0, 0, 0.05);
+  --color-bg-main: #f8f7ff;
+  --color-text-primary: #1f1f2e;
+  --color-text-secondary: #6b7280;
+  --color-text-muted: #9ca3af;
+  --color-accent: #6366f1;
+  --color-accent-hover: #4f46e5;
+  --color-accent-light: #e0e7ff;
+  --color-accent-soft: #c7d2fe;
+  --color-success: #10b981;
+  --color-success-light: #d1fae5;
+  --color-warning: #f59e0b;
+  --color-warning-light: #fef3c7;
+  --color-error: #ef4444;
+  --color-error-light: #fee2e2;
+  --color-info: #3b82f6;
+  --color-info-light: #dbeafe;
+  --color-achieved: #10b981;
+  --color-partial: #f59e0b;
+  --color-not-achieved: #ef4444;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-card-border) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--color-card-border);
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+body {
+  background: var(--color-bg-main);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  margin: 0;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+  overflow: hidden;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: white;
+}
